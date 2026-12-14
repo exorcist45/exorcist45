@@ -1,18 +1,36 @@
-👀 I am passionate about building intelligent applications and have a strong interest in:
+### Hi there, I'm Ashutosh Chauhan 👋
 
-Machine Learning & AI (See my project:  Hridyasta-smart-cardio-disease-predictor)
-Web Development (Building full-stack apps with Python and JavaScript)
-Linux Systems & Automation
+Software Engineer with experience building and maintaining distributed Python systems, Tango device servers, and CI/CD pipelines for large-scale scientific infrastructure.
 
-⚙️ Open to contributing to projects that use Python for AI/ML or back-end web development.
+🔗 **GitLab Profile:** [https://gitlab.com](https://gitlab.com/ashutosh.ska) · 🔀 **SKAO Contributions:** [View All Merged Merge Requests](https://gitlab.com/groups/ska-telescope/-/merge_requests?scope=all&state=merged&author_username=ashutosh.ska)
 
-### My Skills
+---
 
-![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+### 🔭 Featured Experience: Square Kilometre Array Observatory (SKAO)
+
+Contributed as a **Maintainer & Developer** to the **Telescope Manager Consortium (`ska-tmc`)** subsystem on GitLab, developing Python-based Tango device servers, simulators, and integration suites for distributed telescope control.
+
+* **Core Subsystems Maintained:** [`ska-tmc-centralnode`](https://gitlab.com/ska-telescope/ska-tmc/ska-tmc-centralnode) · [`ska-tmc-subarraynode`](https://gitlab.com/ska-telescope/ska-tmc/ska-tmc-subarraynode) · [`ska-tmc-dishleafnode`](https://gitlab.com/ska-telescope/ska-tmc/ska-tmc-dishleafnode) · [`ska-tmc-cspleafnodes`](https://gitlab.com/ska-telescope/ska-tmc/ska-tmc-cspleafnodes) · [`ska-tmc-sdpleafnodes`](https://gitlab.com/ska-telescope/ska-tmc/ska-tmc-sdpleafnodes)
+* **Integration & Simulation:** [`ska-tmc-low-integration`](https://gitlab.com/ska-telescope/ska-tmc/ska-tmc-low-integration) · [`ska-tmc-mid-integration`](https://gitlab.com/ska-telescope/ska-tmc/ska-tmc-mid-integration) · [`ska-tmc-simulators`](https://gitlab.com/ska-telescope/ska-tmc/ska-tmc-simulators) · [`ska-tmc-resource-monitor`](https://gitlab.com/ska-telescope/ska-tmc/ska-tmc-resource-monitor)
+* **Browse All My SKAO Code:** [View all my merged Merge Requests across `ska-telescope` →](https://gitlab.com/groups/ska-telescope/-/merge_requests?scope=all&state=merged&author_username=ashutosh.ska)
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+* **Languages & Control Systems:** `Python` · `PyTango` · `JavaScript`
+* **DevOps, Cloud & Containers:** `Linux` · `Docker` · `Kubernetes` · `Helm` · `GitLab CI/CD` · `Git`
+* **Data Science & Machine Learning:** `TensorFlow` · `scikit-learn` · `Pandas` · `NumPy`
+* **Testing & Architecture:** `Pytest` · `Distributed Control Systems` · `Event-Driven Architecture`
+
+---
+
+### 💡 Other Interests & Personal Projects
+
+* **Machine Learning & AI:** Built [`Hridyasta-smart-cardio-disease-predictor`](https://github.com/exorcist45/Hridyasta-smart-cardio-disease-predictor) using Python and scikit-learn.
+* **Backend & Web Development:** Building full-stack applications and automation tools with Python and JavaScript.
+* 🤝 Open to backend engineering, distributed systems, and Python automation roles or collaborations.
+
 <!---
 exorcist45/exorcist45 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
